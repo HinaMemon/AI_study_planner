@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Timetable</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="page-title">📅 Your Study Timetable</h1>
+
+    <div class="note-box">
+        <h2>Study Period</h2>
+        <p>From: {{ plan.start_date }}  |  To: {{ plan.end_date }}</p>
+    </div>
+
+    {% for day in plan.daily_plan %}
+    <div class="day-card">
+        <h3>{{ day.date }}</h3>
+        {% for task in day.tasks %}
+        <div class="task-card">
+            <span>📘 {{ task.subject }} - {{ task.type }}</span>
+            <span class="task-hours">⏱ {{ task.hours }} hr</span>
+        </div>
+        {% endfor %}
+    </div>
+    {% endfor %}
+
+    <div class="footer">
+        Made with 💜 by <b>Hina Memon</b>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subjects</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="page-title">📚 Add Your Subjects</h1>
+
+    <div class="note-box">
+        <h2>Step 2: Subject Details</h2>
+        <p>Enter your subjects, weak/strong level, total & completed topics.</p>
+    </div>
+
+    <form method="POST" class="form-box">
+
+        <input type="text" name="name" placeholder="Subject Name" required class="input-field">
+
+        <select name="strength" class="input-field">
+            <option value="weak">Weak 😟</option>
+            <option value="strong">Strong 💪</option>
+        </select>
+
+        <input type="number" name="total" placeholder="Total Topics" required class="input-field">
+        <input type="number" name="completed" placeholder="Completed Topics" required class="input-field">
+
+        <button type="submit" class="btn-submit">➕ Add Subject</button>
+    </form>
+
+    <a href="/timetable?exam_date={{ exam_date }}">
+        <button class="btn-submit">Generate Timetable 🗓</button>
+    </a>
+
+    <div class="footer">
+        Made with 💜 by <b>Hina Memon</b>
+    </div>
+
+</div>
+
+</body>
+</html>

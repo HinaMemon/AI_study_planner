@@ -1,0 +1,114 @@
+/* BODY & CONTAINER */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+/* PAGE TITLE */
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    color: #3b3b98;
+    margin-bottom: 30px;
+}
+
+/* NOTE BOX */
+.note-box {
+    background: #fff8dc;
+    padding: 20px 25px;
+    border-left: 8px solid #ff6b6b;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FORM BOX */
+.form-box {
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUT FIELDS */
+.input-field {
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    outline: none;
+}
+
+/* BUTTONS */
+.btn-submit {
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: #3b3b98;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #ff6b6b;
+    transform: scale(1.03);
+}
+
+/* DAY CARD */
+.day-card {
+    background: #fff;
+    padding: 20px;
+    border-left: 6px solid #4bcffa;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* TASK CARD */
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    background: #fef9f9;
+    padding: 12px 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #ff6b6b;
+    font-size: 14px;
+}
+
+/* TASK HOURS */
+.task-hours {
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* LIGHT ANIMATION */
+.note-box, .day-card, .task-card {
+    animation: fadeIn 0.7s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
